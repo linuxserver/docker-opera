@@ -492,7 +492,7 @@ netcat-traditional              1.10-50                               deb
 openssh-client                  1:10.0p1-7+deb13u4                    deb       
 openssl                         3.5.10-1~deb13u1                      deb       
 openssl-provider-legacy         3.5.10-1~deb13u1                      deb       
-opera-stable                    142.0.6098.9                          deb       
+opera-stable                    142.0.6098.32                         deb       
 parted                          3.6-5+deb13u1                         deb       
 passwd                          1:4.17.4-2+deb13u1                    deb       
 pci.ids                         0.0~2025.06.09-1                      deb       
